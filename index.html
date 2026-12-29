@@ -837,6 +837,10 @@
               <label for="cr-phone"><span data-i18n="lblPhone">Əlaqə nömrəniz</span> <span class="req">*</span></label>
               <input id="cr-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+995 ...">
             </div>
+            <div class="field">
+              <label for="cr-pid"><span data-i18n="lblPid">Şəxsi nömrə (11 rəqəm)</span> <span class="req">*</span></label>
+              <input id="cr-pid" name="pid" type="text" inputmode="numeric" autocomplete="off" maxlength="11" placeholder="00000000000">
+            </div>
             <div class="field field-wide">
               <label for="cr-product"><span data-i18n="lblProduct">İstədiyiniz məhsul</span> <span class="req">*</span></label>
               <input id="cr-product" name="product" type="text" data-i18n-ph="phProduct" placeholder="Məsələn: iPhone 18 Pro Max">
@@ -1023,7 +1027,7 @@
     "creditH2":"Telefonu kreditlə almaq istəyirsiniz?",
     "creditLead":"Məhsul kartında “Kreditə al” düyməsini basın və ya məlumatları özünüz doldurun. Təxmini aylıq ödənişi görün və müraciəti SMS ilə göndərin.",
     "lblName":"Adınız", "lblPhone":"Əlaqə nömrəniz", "lblProduct":"İstədiyiniz məhsul",
-    "lblPrice":"Məhsulun qiyməti (₾)", "lblDown":"İlkin ödəniş (₾)", "lblTerm":"Müddət (ay)",
+    "lblPrice":"Məhsulun qiyməti (₾)", "lblDown":"İlkin ödəniş (₾)", "lblTerm":"Müddət (ay)", "lblPid":"Şəxsi nömrə (11 rəqəm)",
     "phName":"Məsələn: Əli", "phProduct":"Məsələn: iPhone 18 Pro Max", "phTerm":"Məsələn: 12",
     "hintPrice":"Qiyməti bilmirsinizsə, əvvəlcə SMS ilə soruşun.",
     "hintDown":"İlkin ödənişsizdirsə, boş saxlayın.",
@@ -1056,7 +1060,7 @@
     "cartEmptyP":"Kataloqdan model seçib “Səbətə at” düyməsini basın.",
     "cartItemNote":"Qiymət SMS ilə dəqiqləşdiriləcək", "dec":"Azalt", "inc":"Artır",
     "perMonth":"₾ / ay", "monthUnit":"ay",
-    "errPrefix":"Zəhmət olmasa, ", "errName":"adınızı yazın",
+    "errPrefix":"Zəhmət olmasa, ", "errName":"adınızı yazın", "errPid":"şəxsi nömrəni 11 rəqəm yazın",
     "errPhone":"əlaqə nömrənizi düzgün yazın", "errProduct":"istədiyiniz məhsulu yazın",
     "errPrice":"məhsulun qiymətini yazın", "errDownNeg":"ilkin ödəniş mənfi ola bilməz",
     "errDownBig":"ilkin ödəniş qiymətdən az olmalıdır", "errTerm":"müddəti ayla yazın",
@@ -1066,7 +1070,7 @@
     "smsOrderIntro":"Salam, Max.Mobille. Sifariş vermək istəyirəm:",
     "smsOrderOutro":"Qiymət və məlumat üçün cavab yazmağınızı xahiş edirəm.",
     "smsCreditIntro":"Salam, Max.Mobille. Kreditə müraciət etmək istəyirəm.",
-    "smsName":"Ad", "smsPhone":"Əlaqə nömrəsi", "smsProduct":"Məhsul", "smsPrice":"Qiymət",
+    "smsName":"Ad", "smsPhone":"Əlaqə nömrəsi", "smsPid":"Şəxsi nömrə", "smsProduct":"Məhsul", "smsPrice":"Qiymət",
     "smsDown":"İlkin ödəniş", "smsTerm":"Müddət", "smsMonthly":"Təxmini aylıq ödəniş",
     "smsPromo":"Salam, Max.Mobille. iPhone 18 Pro Max haqqında məlumat və qiymət öyrənmək istəyirəm.",
     "smsFestive":"Salam, Max.Mobille. Yeni il hədiyyəsi üçün telefon və aksesuarlar haqqında məlumat istəyirəm."
@@ -1104,7 +1108,7 @@
     "creditH2":"გსურთ ტელეფონის განვადებით ყიდვა?",
     "creditLead":"პროდუქტის ბარათზე დააჭირეთ „განვადებით ყიდვას“ ან თავად შეავსეთ მონაცემები. ნახეთ სავარაუდო ყოველთვიური გადახდა და განაცხადი SMS-ით გამოგზავნეთ.",
     "lblName":"თქვენი სახელი", "lblPhone":"საკონტაქტო ნომერი", "lblProduct":"სასურველი პროდუქტი",
-    "lblPrice":"პროდუქტის ფასი (₾)", "lblDown":"პირველი შენატანი (₾)", "lblTerm":"ვადა (თვე)",
+    "lblPrice":"პროდუქტის ფასი (₾)", "lblDown":"პირველი შენატანი (₾)", "lblTerm":"ვადა (თვე)", "lblPid":"პირადი ნომერი (11 ციფრი)",
     "phName":"მაგ.: გიორგი", "phProduct":"მაგ.: iPhone 18 Pro Max", "phTerm":"მაგ.: 12",
     "hintPrice":"თუ ფასი არ იცით, ჯერ SMS-ით იკითხეთ.",
     "hintDown":"თუ პირველი შენატანი არ გაქვთ, ცარიელი დატოვეთ.",
@@ -1137,7 +1141,7 @@
     "cartEmptyP":"კატალოგიდან აირჩიეთ მოდელი და დააჭირეთ „კალათაში დამატებას“.",
     "cartItemNote":"ფასი SMS-ით დაზუსტდება", "dec":"შემცირება", "inc":"გაზრდა",
     "perMonth":"₾ / თვე", "monthUnit":"თვე",
-    "errPrefix":"გთხოვთ, ", "errName":"მიუთითოთ თქვენი სახელი",
+    "errPrefix":"გთხოვთ, ", "errName":"მიუთითოთ თქვენი სახელი", "errPid":"მიუთითოთ პირადი ნომერი (11 ციფრი)",
     "errPhone":"სწორად მიუთითოთ საკონტაქტო ნომერი", "errProduct":"მიუთითოთ სასურველი პროდუქტი",
     "errPrice":"მიუთითოთ პროდუქტის ფასი", "errDownNeg":"პირველი შენატანი უარყოფითი ვერ იქნება",
     "errDownBig":"პირველი შენატანი ფასზე ნაკლები უნდა იყოს", "errTerm":"მიუთითოთ ვადა თვეებში",
@@ -1147,7 +1151,7 @@
     "smsOrderIntro":"გამარჯობა, Max.Mobille. შეკვეთის გაკეთება მინდა:",
     "smsOrderOutro":"ფასი და დეტალები მომწერეთ, გთხოვთ.",
     "smsCreditIntro":"გამარჯობა, Max.Mobille. განვადებაზე განაცხადის შევსება მინდა.",
-    "smsName":"სახელი", "smsPhone":"საკონტაქტო ნომერი", "smsProduct":"პროდუქტი", "smsPrice":"ფასი",
+    "smsName":"სახელი", "smsPhone":"საკონტაქტო ნომერი", "smsPid":"პირადი ნომერი", "smsProduct":"პროდუქტი", "smsPrice":"ფასი",
     "smsDown":"პირველი შენატანი", "smsTerm":"ვადა", "smsMonthly":"სავარაუდო ყოველთვიური გადახდა",
     "smsPromo":"გამარჯობა, Max.Mobille. iPhone 18 Pro Max-ზე ინფორმაცია და ფასი მომწერეთ.",
     "smsFestive":"გამარჯობა, Max.Mobille. საახალწლო საჩუქრისთვის ტელეფონებისა და აქსესუარების შესახებ ინფორმაცია მინდა."
@@ -1185,7 +1189,7 @@
     "creditH2":"Want to buy a phone on credit?",
     "creditLead":"Tap “Buy on credit” on a product card or fill in the details yourself. See the estimated monthly payment and send your application by SMS.",
     "lblName":"Your name", "lblPhone":"Your contact number", "lblProduct":"Product you want",
-    "lblPrice":"Product price (₾)", "lblDown":"Down payment (₾)", "lblTerm":"Term (months)",
+    "lblPrice":"Product price (₾)", "lblDown":"Down payment (₾)", "lblTerm":"Term (months)", "lblPid":"Personal number (11 digits)",
     "phName":"e.g. Ali", "phProduct":"e.g. iPhone 18 Pro Max", "phTerm":"e.g. 12",
     "hintPrice":"If you don't know the price, ask by SMS first.",
     "hintDown":"Leave empty if there's no down payment.",
@@ -1218,7 +1222,7 @@
     "cartEmptyP":"Pick a model from the catalog and tap “Add to cart”.",
     "cartItemNote":"Price to be confirmed by SMS", "dec":"Decrease", "inc":"Increase",
     "perMonth":"₾ / month", "monthUnit":"months",
-    "errPrefix":"Please ", "errName":"enter your name",
+    "errPrefix":"Please ", "errName":"enter your name", "errPid":"enter your 11-digit personal number",
     "errPhone":"enter a valid contact number", "errProduct":"enter the product you want",
     "errPrice":"enter the product price", "errDownNeg":"the down payment cannot be negative",
     "errDownBig":"the down payment must be less than the price", "errTerm":"enter the term in months",
@@ -1228,7 +1232,7 @@
     "smsOrderIntro":"Hello, Max.Mobille. I'd like to place an order:",
     "smsOrderOutro":"Please reply with the price and details.",
     "smsCreditIntro":"Hello, Max.Mobille. I'd like to apply for credit.",
-    "smsName":"Name", "smsPhone":"Contact number", "smsProduct":"Product", "smsPrice":"Price",
+    "smsName":"Name", "smsPhone":"Contact number", "smsPid":"Personal number", "smsProduct":"Product", "smsPrice":"Price",
     "smsDown":"Down payment", "smsTerm":"Term", "smsMonthly":"Estimated monthly payment",
     "smsPromo":"Hello, Max.Mobille. I'd like information and the price for the iPhone 18 Pro Max.",
     "smsFestive":"Hello, Max.Mobille. I'd like information about phones and accessories for a New Year gift."
@@ -2337,6 +2341,7 @@
   var cr = {
     form: document.getElementById("credit-form"),
     name: document.getElementById("cr-name"), phone: document.getElementById("cr-phone"),
+    pid: document.getElementById("cr-pid"),
     product: document.getElementById("cr-product"), price: document.getElementById("cr-price"),
     down: document.getElementById("cr-down"), term: document.getElementById("cr-term"),
     error: document.getElementById("credit-error"), send: document.getElementById("credit-send"),
@@ -2374,16 +2379,21 @@
   [cr.product, cr.price, cr.down, cr.term].forEach(function(el){
     el.addEventListener("input", updateCredit);
   });
+  cr.pid.addEventListener("input", function(){
+    var d = cr.pid.value.replace(/\D/g, "").slice(0, 11);
+    if (cr.pid.value !== d) cr.pid.value = d;
+  });
   function handleCredit(e){
     var isSubmit = e.type === "submit";
     if (isSubmit) e.preventDefault();
     var v = creditValues(), problems = [];
-    [cr.name, cr.phone, cr.product, cr.price, cr.down, cr.term].forEach(function(el){
+    [cr.name, cr.phone, cr.pid, cr.product, cr.price, cr.down, cr.term].forEach(function(el){
       el.removeAttribute("aria-invalid");
     });
     function bad(el, msg){ el.setAttribute("aria-invalid","true"); problems.push(msg); }
     if (!cr.name.value.trim()) bad(cr.name, t("errName"));
     if (cr.phone.value.replace(/\D/g,"").length < 7) bad(cr.phone, t("errPhone"));
+    if (cr.pid.value.replace(/\D/g,"").length !== 11) bad(cr.pid, t("errPid"));
     if (!cr.product.value.trim()) bad(cr.product, t("errProduct"));
     if (v.price === null || v.price <= 0) bad(cr.price, t("errPrice"));
     if (v.down < 0) bad(cr.down, t("errDownNeg"));
@@ -2403,6 +2413,7 @@
       t("smsCreditIntro"),
       t("smsName") + ": " + cr.name.value.trim(),
       t("smsPhone") + ": " + cr.phone.value.trim(),
+      t("smsPid") + ": " + cr.pid.value.replace(/\D/g,""),
       t("smsProduct") + ": " + cr.product.value.trim(),
       t("smsPrice") + ": " + fmt(v.price),
       t("smsDown") + ": " + fmt(v.down),
